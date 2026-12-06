@@ -1,0 +1,57 @@
+
+Golang is a powerful language with the help of which you can make :
+Fast, Performant, Efficient Application 
+
+Synatx of go is simple
+
+golang is an OpenSource Language made by Google
+
+golang is a strictly typed language (C langauge on Steroid)
+
+Program made in the golang is directly compiled into machine code this means it is increadibly fast run 
+
+golang concurrency model/support is next level :-
+
+It makes lightweight threads which is also called go routines
+
+golang can be used to make powerful multthtreaded Application
+
+Many High Profile company uses golang in Production which include Google, Uber, Netflix, Dropbox, twitch
+
+We can learn new things in Golang like :-
+Multithreading, Mutexes, Buffers, Networks
+
+Golang can be used to make Powerful Backend System and Cloud Applications
+
+Docker and Kubernetes are Written in go
+
+Standard Library of golang is so much capable so that we don't have to depend upon third party Libraries and all
+
+Standard Library is inbuilt in golang
+
+======
+
+Basics
+Advanced Topics :- Go routines, channels, Buffers
+Backend Project
+
+=====
+
+5 Reason to choose Golang :-
+1) Build Time :- Application Bulding time (In CI/CD Pipelines the less time your application taken to build more better it is, CI/CD Resources are also used less) If an application is fast build then we can fast test and ship it
+Go has very less build time
+
+
+2) Fast Startup :- When application is deployed and run then how much time it take to up and run and accept the request
+It matters when we are serious project, when auto scaling is required then we need to start new instances for our project, if our fast startup time is quick then we can easily up scale and handle the traffic spike
+Startup time matters, it is very fast in go programs, when go program compile in machine code no intermediate step is required to chnage it into runtime code and all
+
+3) Performance and Efficiecy :- Go program uses server resources memory and cpu uses it efficiently 
+Memory usgae of go programs is very less 
+Because of concurrency model of cpu it utilize cpu efficiently
+
+Go Routines :- lightweight threads, machine code so it perfomance it always best 
+
+4) Concurrency model :- It contain go routines (Muiltithreaded, it utilizes all the cores of the cpu/resources efficiently wuth the help of Go Routines)
+
+5) Static Typing and compilation :- 
